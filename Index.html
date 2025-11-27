@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Heladería Dulce Frío</title>
+  <style>
+    body {
+      background-image: url('Imagenes/Fondo.jpg');
+      background-size: 80px;
+      background-repeat: repeat;
+      background-position: center;
+      background-color: #e4d7d7;
+      font-family: 'Times New Roman', Times, serif;
+      margin: 0;
+      padding: 0;
+      color: #4b2c2c;
+    }
+
+    .contenedor {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    header {
+      background-color: #ffb6c1;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4b2c2c;
+      font-weight: bold;
+      margin: 10px 15px;
+    }
+
+    .ofertas {
+      background-color: #ffe4e1;
+      text-align: center;
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #b22222;
+      border-bottom: 2px solid #ff69b4;
+    }
+
+    .contenido {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-column-gap: 100px;
+      grid-row-gap: 60px;
+      padding: 50px 0;
+    }
+
+    .columna {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .columna h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #8b0000;
+    }
+
+    .producto {
+      width: 250px;
+      height: 250px;
+      padding: 10px;
+      background-color: #eed2db;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(202, 94, 94, 0.89);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .producto img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 0 8px rgb(250, 249, 249);
+    }
+
+    .precio {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .boton {
+      display: inline-block;
+      margin: 40px auto;
+      padding: 12px 24px;
+      background-color: #ff69b4;
+      color: rgba(245, 245, 245, 0.89);
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="contenedor">
+      <nav>
+        <a href="#">INICIO</a>
+        <a href="#">PRECIOS</a>
+        <a href="#">CONTACTANOS</a>
+        <a href="#">CALENDARIO DE OFERTAS</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ofertas">
+    Oferta del día: ¡Barquilla + topping de fresa por solo 1.50$!
+  </div>
+
+  <div class="contenedor">
+    <div class="contenido">
+      <!-- 🍦 Helados -->
+      <div class="columna">
+        <h2>Helados</h2>
+        <div class="producto">
+          <img src="Imagenes/helado-de-chocolate.jpg" alt="Helado de chocolate" />
+          <div class="precio">Helados de chocolate + toppings: 5$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/paleta-de-chocolate.jpg" alt="Paletas" />
+          <div class="precio">Paletas por tan solo: 2$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/barquilla-de-chocolate.jpg" alt="Barquillas" />
+          <div class="precio">Barquillas por tan solo: 1$</div>
+        </div>
+      </div>
+
+      <!-- 🍧 Helados de Yogurt -->
+      <div class="columna">
+        <h2>Helados de Yogurt</h2>
+        <div class="producto">
+          <img src="Imagenes/yogurt-frutal.jpg" alt="Yogurt frutal" />
+          <div class="precio">Yogurt con frutas: 3.5$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/yogurt-natural.jpg" alt="Yogurt natural" />
+          <div class="precio">Yogurt natural con miel: 3$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/yogurt-granola.jpg" alt="Yogurt con granola" />
+          <div class="precio">Yogurt con granola: 4$</div>
+        </div>
+      </div>
+
+      <!-- 🍫 Toppings -->
+      <div class="columna">
+        <h2>Toppings</h2>
+        <div class="producto">
+          <img src="Imagenes/topping-fresa.jpg" alt="Topping de fresa" />
+          <div class="precio">Topping de fresa: 1$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/topping-chispas.jpg" alt="Topping de chispas" />
+          <div class="precio">Chispas de colores: 0.5$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/topping-sirope.jpg" alt="Topping de sirope" />
+          <div class="precio">Sirope de chocolate: 0.75$</div>
+        </div>
+      </div>
+
+      <!-- 🍓 Toppings Frutales -->
+      <div class="columna">
+        <h2>Toppings Frutales</h2>
+        <div class="producto">
+          <img src="Imagenes/topping-banana.jpg" alt="Topping de banana" />
+          <div class="precio">Rodajas de banana: 0.75$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/topping-kiwi.jpg" alt="Topping de kiwi" />
+          <div class="precio">Kiwi fresco: 1$</div>
+        </div>
+        <div class="producto">
+          <img src="Imagenes/topping-mango.jpg" alt="Topping de mango" />
+          <div class="precio">Cubos de mango: 0.85$</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center">
+      <a href="#" class="boton">Acerca de Nosotros</a>
+    </div>
+  </div>
+
+</body>
+</html>
